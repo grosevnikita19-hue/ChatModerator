@@ -1,0 +1,56 @@
+name: ChatModerator
+version: 1.0
+main: org.example.uglygr0sh.chatmoderator.ChatModerator
+api-version: 1.16
+author: fodi4ka
+description: Система модерации чата от fodi4ka studio.
+website: https://playerok.com/profile/Fodi4ka-Studio/products https://funpay.com/users/6708744/
+
+commands:
+  chatmoderator:
+    description: Основная команда плагина ChatModerator.
+    aliases: [cm, chatmod]
+    permission: chatmoderator.use
+    permission-message: §cУ вас недостаточно прав!
+    usage: |
+      §1====================================================
+      §9§l                ChatModerator 
+      §f
+      §9/cm reload §f- Перезагрузить конфиг плагина
+      §9/cm unmute <ник> §f- Снять мут с игрока
+      §9/cm add <категория> <слово> §f- Добавить слово в список
+      §9/cm remove <категория> <слово> §f- Удалить слово из списка
+      §9/cm check <ник> §f- Проверить наличие блокировки у игрока
+      §9/cm list §f- Открыть список всех активных блокировок
+      §9/cm alerts §f- §aВключить§f/§cВыключить §fуведомления
+      §f
+      §1=====================================================
+
+permissions:
+  chatmoderator.use:
+    description: Базовое право на использование команд плагина.
+    default: op
+  chatmoderator.reload:
+    description: Право на перезагрузку конфигурации плагина.
+    default: op
+  chatmoderator.unmute:
+    description: Право на размучивание игроков.
+    default: op
+  chatmoderator.add:
+    description: Право на добавление новых запрещенных слов в категории.
+    default: op
+  chatmoderator.alerts:
+    description: Право на получение уведомлений о нарушениях и использование команды alerts.
+    default: op
+  chatmoderator.remove:
+    description: Право на удаление слова из списка.
+    default: op
+  chatmoderator.list:
+    description: Право на проверку списка заблокированных игроков.
+    default: op
+  chatmoderator.check:
+    description: Право на проверку блокировки игрока.
+    default: op
+  chatmoderator.bypass:
+    description: Право на обход блокировок.
+    default: op
